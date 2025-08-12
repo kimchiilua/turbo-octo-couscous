@@ -1,0 +1,60 @@
+-- PET SPAWNER MADE BY YOSHIKURO
+
+local Spawner = {}
+
+-- Tables of supported items
+local pets = {
+    "Raccoon",
+    "Dilophosaurus Titanic Rainbow",
+    "Gold Titanic Dilophosaurus",
+    "Mimic Rainbow Titanic"
+}
+
+local seeds = {
+    "Candy Blossom"
+}
+
+local eggs = {
+    "Night Egg"
+}
+
+-- Methods
+function Spawner.GetPets()
+    print("PET SPAWNER MADE BY YOSHIKURO - Supported Pets List:")
+    return pets
+end
+
+function Spawner.GetSeeds()
+    return seeds
+end
+
+function Spawner.GetEggs()
+    return eggs
+end
+
+function Spawner.SpawnPet(name, weight, age)
+    print("PET SPAWNER MADE BY YOSHIKURO - Spawning Pet:", name, "Weight:", weight.."KG", "Age:", age)
+    -- Game logic here
+end
+
+function Spawner.SpawnSeed(name)
+    print("PET SPAWNER MADE BY YOSHIKURO - Spawning Seed:", name)
+    -- Game logic here
+end
+
+function Spawner.SpawnEgg(name)
+    print("PET SPAWNER MADE BY YOSHIKURO - Spawning Egg:", name)
+    -- Game logic here
+end
+
+function Spawner.Spin(name)
+    print("PET SPAWNER MADE BY YOSHIKURO - Spinning:", name)
+    -- Game logic here
+end
+
+function Spawner.Load()
+    print("PET SPAWNER MADE BY YOSHIKURO - Default UI Loaded")
+    -- UI logic here
+end
+
+return Spawner
